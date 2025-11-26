@@ -15,22 +15,42 @@
     <link rel="stylesheet" href="/style.css" />
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.js"></script>
+    <script src="https://unpkg.com/leaflet-polylinedecorator@1.6.0/dist/leaflet.polylineDecorator.js"></script>
     <script src="/socket.io/socket.io.js"></script>
   </head>
   <body>
     <div id="topbar">
-      <h1>Ambulance Dashboard</h1>
+      <h1>🚑 IoT Ambulance Traffic Clearance System</h1>
     </div>
-    <div id="container">
-      <div id="map"></div>
-      <div id="panel">
-        <h2>Traffic Light Status</h2>
-        <ul id="lightsList"></ul>
-        <h2>Ambulances</h2>
-        <ul id="ambulanceList"></ul>
-        <h2>Notifications</h2>
-        <div id="notifications"></div>
-      </div>
+
+    <div id="map"></div>
+
+    <div id="panel">
+      <h2>🏥 Hospitals (<span id="hospitalCount">0</span>)</h2>
+      <button id="discoverBtn" onclick="discoverHospitals()">
+        🔍 Discover Nearby Hospitals
+      </button>
+      <div
+        id="discoveryStatus"
+        style="font-size: 12px; margin-top: 8px; color: #666"
+      ></div>
+      <div
+        id="hospitalList"
+        style="
+          max-height: 150px;
+          overflow-y: auto;
+          margin-top: 10px;
+          border: 1px solid #ddd;
+          padding: 6px;
+          border-radius: 4px;
+        "
+      ></div>
+
+      <h2>🚦 Traffic Lights Status</h2>
+      <ul id="lightsList"></ul>
+
+      <h2>🚑 Active Ambulances</h2>
+      <ul id="ambulanceList"></ul>
     </div>
 
     <script src="/map-client.js"></script>

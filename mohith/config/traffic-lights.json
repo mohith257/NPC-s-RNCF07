@@ -1,71 +1,176 @@
 [
   {
     "id": "INT001",
-    "name": "Trinity Circle Junction",
-    "lat": 12.9756,
-    "lng": 77.604,
+    "name": "Koramangala 5th Block Junction",
+    "lat": 12.938510275,
+    "lng": 77.63272570000001,
     "signals": [
-      { "id": "TL001_N", "direction": "North", "lat": 12.9759, "lng": 77.6039 },
-      { "id": "TL001_S", "direction": "South", "lat": 12.9753, "lng": 77.6041 },
-      { "id": "TL001_E", "direction": "East", "lat": 12.9756, "lng": 77.6045 },
-      { "id": "TL001_W", "direction": "West", "lat": 12.9756, "lng": 77.6035 }
+      {
+        "id": "TL1_W",
+        "direction": "West",
+        "lat": 12.9385736,
+        "lng": 77.6325528
+      },
+      {
+        "id": "TL1_E",
+        "direction": "East",
+        "lat": 12.9384443,
+        "lng": 77.6328936
+      },
+      {
+        "id": "TL1_S",
+        "direction": "South",
+        "lat": 12.9383568,
+        "lng": 77.6328208
+      },
+      {
+        "id": "TL1_N",
+        "direction": "North",
+        "lat": 12.9386664,
+        "lng": 77.6326356
+      }
     ]
   },
   {
     "id": "INT002",
-    "name": "Dairy Circle Junction",
-    "lat": 12.9475,
-    "lng": 77.5742,
+    "name": "Koramangala 6th Block Junction",
+    "lat": 12.93727625,
+    "lng": 77.626935275,
     "signals": [
-      { "id": "TL002_N", "direction": "North", "lat": 12.9478, "lng": 77.5739 },
-      { "id": "TL002_S", "direction": "South", "lat": 12.9472, "lng": 77.5741 },
-      { "id": "TL002_E", "direction": "East", "lat": 12.9475, "lng": 77.5745 }
+      {
+        "id": "TL2_E",
+        "direction": "East",
+        "lat": 12.9373044,
+        "lng": 77.6270752
+      },
+      {
+        "id": "TL2_N",
+        "direction": "North",
+        "lat": 12.9374466,
+        "lng": 77.6268399
+      },
+      {
+        "id": "TL2_S",
+        "direction": "South",
+        "lat": 12.9371207,
+        "lng": 77.6270122
+      },
+      {
+        "id": "TL2_W",
+        "direction": "West",
+        "lat": 12.9372333,
+        "lng": 77.6268138
+      }
     ]
   },
   {
     "id": "INT003",
-    "name": "Silk Board Junction",
-    "lat": 12.9169,
-    "lng": 77.6234,
+    "name": "Sony World Junction",
+    "lat": 12.935838666666667,
+    "lng": 77.61531246666667,
     "signals": [
-      { "id": "TL003_N", "direction": "North", "lat": 12.9172, "lng": 77.6235 },
-      { "id": "TL003_S", "direction": "South", "lat": 12.9166, "lng": 77.6237 },
-      { "id": "TL003_E", "direction": "East", "lat": 12.9169, "lng": 77.6241 },
-      { "id": "TL003_W", "direction": "West", "lat": 12.9169, "lng": 77.6231 }
+      {
+        "id": "TL3_S",
+        "direction": "South",
+        "lat": 12.935775,
+        "lng": 77.6153649
+      },
+      {
+        "id": "TL3_W",
+        "direction": "West",
+        "lat": 12.9358762,
+        "lng": 77.6152156
+      },
+      {
+        "id": "TL3_E",
+        "direction": "East",
+        "lat": 12.9358648,
+        "lng": 77.6153569
+      }
     ]
   },
   {
     "id": "INT004",
-    "name": "Outer Ring Road & Marathahalli",
-    "lat": 12.9595,
-    "lng": 77.6466,
+    "name": "Koramangala 7th Block Junction",
+    "lat": 12.934443774999998,
+    "lng": 77.62967005,
     "signals": [
-      { "id": "TL004_N", "direction": "North", "lat": 12.9598, "lng": 77.6467 },
-      { "id": "TL004_S", "direction": "South", "lat": 12.9592, "lng": 77.6469 },
-      { "id": "TL004_W", "direction": "West", "lat": 12.9595, "lng": 77.6463 }
+      {
+        "id": "TL4_S",
+        "direction": "South",
+        "lat": 12.9342983,
+        "lng": 77.6297442
+      },
+      {
+        "id": "TL4_N",
+        "direction": "North",
+        "lat": 12.9345563,
+        "lng": 77.629595
+      },
+      {
+        "id": "TL4_E",
+        "direction": "East",
+        "lat": 12.9345296,
+        "lng": 77.6297801
+      },
+      {
+        "id": "TL4_W",
+        "direction": "West",
+        "lat": 12.9343909,
+        "lng": 77.6295609
+      }
     ]
   },
   {
     "id": "INT005",
-    "name": "Kempegowda Circle - Majestic",
-    "lat": 12.9767,
-    "lng": 77.5706,
+    "name": "Jyoti Nivas College Junction",
+    "lat": 12.934409500000001,
+    "lng": 77.61243143333333,
     "signals": [
-      { "id": "TL005_N", "direction": "North", "lat": 12.977, "lng": 77.5705 },
-      { "id": "TL005_S", "direction": "South", "lat": 12.9764, "lng": 77.5707 },
-      { "id": "TL005_E", "direction": "East", "lat": 12.9767, "lng": 77.5711 },
-      { "id": "TL005_W", "direction": "West", "lat": 12.9767, "lng": 77.5701 }
+      {
+        "id": "TL5_N",
+        "direction": "North",
+        "lat": 12.9345385,
+        "lng": 77.6123203
+      },
+      {
+        "id": "TL5_S",
+        "direction": "South",
+        "lat": 12.9342159,
+        "lng": 77.6123554
+      },
+      {
+        "id": "TL5_E",
+        "direction": "East",
+        "lat": 12.9344741,
+        "lng": 77.6126186
+      }
     ]
   },
   {
     "id": "INT006",
-    "name": "Kormangala Water Tank Junction",
-    "lat": 12.9349,
-    "lng": 77.6248,
+    "name": "Koramangala Water Tank Junction",
+    "lat": 12.931881275,
+    "lng": 77.61349355,
     "signals": [
-      { "id": "TL006_N", "direction": "North", "lat": 12.9352, "lng": 77.6245 },
-      { "id": "TL006_S", "direction": "South", "lat": 12.9346, "lng": 77.6247 },
-      { "id": "TL006_E", "direction": "East", "lat": 12.9349, "lng": 77.6251 }
+      {
+        "id": "TL6_W",
+        "direction": "West",
+        "lat": 12.9319553,
+        "lng": 77.613411
+      },
+      {
+        "id": "TL6_E",
+        "direction": "East",
+        "lat": 12.9319484,
+        "lng": 77.6137122
+      },
+      {
+        "id": "TL6_S",
+        "direction": "South",
+        "lat": 12.93179,
+        "lng": 77.6134078
+      }
     ]
   }
 ]

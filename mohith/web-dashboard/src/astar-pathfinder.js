@@ -1,10 +1,35 @@
 // A* Pathfinding Algorithm Implementation
 class AStarPathfinder {
   constructor(trafficLights, hospitals) {
-    this.trafficLights = trafficLights;
+    this.intersections = trafficLights; // Store original intersection structure
     this.hospitals = hospitals;
+    
+    // Flatten traffic lights from intersections structure
+    this.trafficLights = [];
+    trafficLights.forEach(intersection => {
+      if (intersection.signals && Array.isArray(intersection.signals)) {
+        // Add individual signals
+        intersection.signals.forEach(signal => {
+          this.trafficLights.push({
+            id: signal.id,
+            lat: signal.lat,
+            lng: signal.lng,
+            name: signal.direction
+          });
+        });
+      } else {
+        // Fallback: use intersection center point
+        this.trafficLights.push({
+          id: intersection.id,
+          lat: intersection.lat,
+          lng: intersection.lng,
+          name: intersection.name
+        });
+      }
+    });
+    
     // Create grid nodes from traffic lights and hospitals
-    this.nodes = [...trafficLights, ...hospitals];
+    this.nodes = [...this.trafficLights, ...hospitals];
   }
 
   // Haversine distance (heuristic for A*)
@@ -25,6 +50,7 @@ class AStarPathfinder {
 
   // Find nearest hospital
   findNearestHospital(ambulanceLat, ambulanceLng) {
+    const startTime = Date.now();
     let nearest = null;
     let minDistance = Infinity;
 
@@ -39,11 +65,13 @@ class AStarPathfinder {
       }
     });
 
+    console.log(`⚡ A* findNearestHospital: ${Date.now() - startTime}ms`);
     return { hospital: nearest, distance: minDistance };
   }
 
   // A* algorithm to find optimal path through traffic lights
   findOptimalPath(startLat, startLng, endLat, endLng) {
+    const startTime = Date.now();
     const start = { lat: startLat, lng: startLng, id: 'START' };
     const end = { lat: endLat, lng: endLng, id: 'END' };
 
@@ -64,6 +92,7 @@ class AStarPathfinder {
 
       // Check if reached destination
       if (this.haversineDistance(current.lat, current.lng, end.lat, end.lng) < 100) {
+        console.log(`⚡ A* findOptimalPath: ${Date.now() - startTime}ms (found path)`);
         return this.reconstructPath(cameFrom, current, start, end);
       }
 
@@ -91,6 +120,7 @@ class AStarPathfinder {
     }
 
     // If no path through traffic lights, return direct path
+    console.log(`⚡ A* findOptimalPath: ${Date.now() - startTime}ms`);
     return [start, end];
   }
 

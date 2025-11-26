@@ -4,15 +4,15 @@ const axios = require('axios');
 const SERVER_URL = 'http://localhost:3000/api/ambulance';
 const AMBULANCE_ID = 'AMB001';
 
-// Starting position (Trinity Circle, Bangalore)
-let currentLat = 12.9756;
-let currentLng = 77.6040;
+// Starting position (Koramangala 5th Block Junction)
+let currentLat = 12.9385;
+let currentLng = 77.6327;
 let prevLat = currentLat;
 let prevLng = currentLng;
 
 // Movement parameters
 const SPEED = 0.0001; // Slower, more realistic speed
-const UPDATE_INTERVAL = 3000; // Update every 3 seconds
+const UPDATE_INTERVAL = 2000; // Update every 2 seconds for faster response
 
 let currentHospital = null;
 let currentRouteCoords = [];
@@ -121,8 +121,8 @@ async function sendLocationUpdate() {
       
       if (distToHospital < 0.0005) {
         console.log(`\n🏁 Reached ${currentHospital.name}! Resetting to start...\n`);
-        currentLat = 12.9756;
-        currentLng = 77.6040;
+        currentLat = 12.9385;  // Koramangala 5th Block
+        currentLng = 77.6327;
         currentHospital = null;
         currentRouteCoords = [];
         routeIndex = 0;
@@ -136,7 +136,7 @@ async function sendLocationUpdate() {
 
 console.log('🚑 Ambulance Simulator Started (OSRM Road Routing)');
 console.log(`   Sending updates every ${UPDATE_INTERVAL/1000}s to ${SERVER_URL}`);
-console.log(`   Starting position: Trinity Circle, Bangalore (${currentLat}, ${currentLng})\n`);
+console.log(`   Starting position: Koramangala 5th Block, Bangalore (${currentLat}, ${currentLng})\n`);
 
 // Send initial update immediately
 sendLocationUpdate();

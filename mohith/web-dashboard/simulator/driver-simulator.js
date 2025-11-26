@@ -3,13 +3,13 @@ const io = require('socket.io-client');
 
 const SERVER_URL = 'http://localhost:3000';
 
-// Simulate 5 drivers at different locations
+// Simulate 5 drivers at different locations in Koramangala
 const drivers = [
-  { id: 'Driver1', lat: 37.7750, lng: -122.4185, name: 'Alice' },
-  { id: 'Driver2', lat: 37.7755, lng: -122.4190, name: 'Bob' },
-  { id: 'Driver3', lat: 37.7760, lng: -122.4175, name: 'Charlie' },
-  { id: 'Driver4', lat: 37.7745, lng: -122.4200, name: 'Diana' },
-  { id: 'Driver5', lat: 37.7770, lng: -122.4165, name: 'Eve' }
+  { id: 'Driver1', lat: 12.9350, lng: 77.6250, name: 'Alice' },
+  { id: 'Driver2', lat: 12.9360, lng: 77.6270, name: 'Bob' },
+  { id: 'Driver3', lat: 12.9370, lng: 77.6290, name: 'Charlie' },
+  { id: 'Driver4', lat: 12.9340, lng: 77.6230, name: 'Diana' },
+  { id: 'Driver5', lat: 12.9380, lng: 77.6310, name: 'Eve' }
 ];
 
 drivers.forEach(driver => {

@@ -9,6 +9,7 @@
     "sim:multi": "node simulator/multi-ambulance-simulator.js",
     "sim:traffic": "node simulator/traffic-light-simulator.js",
     "sim:drivers": "node simulator/driver-simulator.js",
+    "sim:vehicles": "node simulator/vehicle-traffic-simulator.js",
     "sim:all": "npm run sim:multi & npm run sim:traffic & npm run sim:drivers"
   },
   "dependencies": {
