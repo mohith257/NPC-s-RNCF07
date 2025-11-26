@@ -1,0 +1,32 @@
+[
+  {
+    "id": "HOSP001",
+    "name": "Manipal Hospital HAL Airport Road",
+    "lat": 12.9698,
+    "lng": 77.6441
+  },
+  {
+    "id": "HOSP002",
+    "name": "Fortis Hospital Bannerghatta Road",
+    "lat": 12.919,
+    "lng": 77.6101
+  },
+  {
+    "id": "HOSP003",
+    "name": "Apollo Hospital Bannerghatta",
+    "lat": 12.9591,
+    "lng": 77.6462
+  },
+  {
+    "id": "HOSP004",
+    "name": "Columbia Asia Hebbal",
+    "lat": 13.0115,
+    "lng": 77.5648
+  },
+  {
+    "id": "HOSP005",
+    "name": "Narayana Health City",
+    "lat": 12.8103,
+    "lng": 77.6661
+  }
+]

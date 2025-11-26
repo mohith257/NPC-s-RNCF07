@@ -1,0 +1,35 @@
+body, html { height: 100%; margin: 0; font-family: Arial, sans-serif; }
+#topbar { background: #222; color: #fff; padding: 10px 16px; }
+#container { display: flex; height: calc(100% - 60px); }
+#map { flex: 2; position: relative; }
+#panel { flex: 1; padding: 12px; overflow: auto; background: #f7f7f7; }
+#lightsList li { margin-bottom: 6px; }
+.center { text-align: center; padding: 20px; }
+.notification { background: #ffefc7; padding: 8px; margin: 6px 0; border-left: 4px solid #ff9800; }
+
+/* Make markers more visible */
+.traffic-light-marker, .hospital-marker, .ambulance-marker {
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+  cursor: pointer;
+}
+
+.traffic-light-marker:hover, .hospital-marker:hover, .ambulance-marker:hover {
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.7));
+  transform: scale(1.1);
+}
+
+/* Leaflet routing instructions hidden */
+.leaflet-routing-container {
+  display: none;
+}
+
+/* Signal direction labels */
+.signal-label {
+  background: rgba(0, 0, 0, 0.7) !important;
+  border: none !important;
+  color: #fff !important;
+  font-weight: bold !important;
+  font-size: 11px !important;
+  padding: 2px 6px !important;
+  border-radius: 3px !important;
+}

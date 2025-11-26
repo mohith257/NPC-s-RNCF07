@@ -1,0 +1,71 @@
+[
+  {
+    "id": "INT001",
+    "name": "Trinity Circle Junction",
+    "lat": 12.9756,
+    "lng": 77.604,
+    "signals": [
+      { "id": "TL001_N", "direction": "North", "lat": 12.9759, "lng": 77.6039 },
+      { "id": "TL001_S", "direction": "South", "lat": 12.9753, "lng": 77.6041 },
+      { "id": "TL001_E", "direction": "East", "lat": 12.9756, "lng": 77.6045 },
+      { "id": "TL001_W", "direction": "West", "lat": 12.9756, "lng": 77.6035 }
+    ]
+  },
+  {
+    "id": "INT002",
+    "name": "Dairy Circle Junction",
+    "lat": 12.9475,
+    "lng": 77.5742,
+    "signals": [
+      { "id": "TL002_N", "direction": "North", "lat": 12.9478, "lng": 77.5739 },
+      { "id": "TL002_S", "direction": "South", "lat": 12.9472, "lng": 77.5741 },
+      { "id": "TL002_E", "direction": "East", "lat": 12.9475, "lng": 77.5745 }
+    ]
+  },
+  {
+    "id": "INT003",
+    "name": "Silk Board Junction",
+    "lat": 12.9169,
+    "lng": 77.6234,
+    "signals": [
+      { "id": "TL003_N", "direction": "North", "lat": 12.9172, "lng": 77.6235 },
+      { "id": "TL003_S", "direction": "South", "lat": 12.9166, "lng": 77.6237 },
+      { "id": "TL003_E", "direction": "East", "lat": 12.9169, "lng": 77.6241 },
+      { "id": "TL003_W", "direction": "West", "lat": 12.9169, "lng": 77.6231 }
+    ]
+  },
+  {
+    "id": "INT004",
+    "name": "Outer Ring Road & Marathahalli",
+    "lat": 12.9595,
+    "lng": 77.6466,
+    "signals": [
+      { "id": "TL004_N", "direction": "North", "lat": 12.9598, "lng": 77.6467 },
+      { "id": "TL004_S", "direction": "South", "lat": 12.9592, "lng": 77.6469 },
+      { "id": "TL004_W", "direction": "West", "lat": 12.9595, "lng": 77.6463 }
+    ]
+  },
+  {
+    "id": "INT005",
+    "name": "Kempegowda Circle - Majestic",
+    "lat": 12.9767,
+    "lng": 77.5706,
+    "signals": [
+      { "id": "TL005_N", "direction": "North", "lat": 12.977, "lng": 77.5705 },
+      { "id": "TL005_S", "direction": "South", "lat": 12.9764, "lng": 77.5707 },
+      { "id": "TL005_E", "direction": "East", "lat": 12.9767, "lng": 77.5711 },
+      { "id": "TL005_W", "direction": "West", "lat": 12.9767, "lng": 77.5701 }
+    ]
+  },
+  {
+    "id": "INT006",
+    "name": "Kormangala Water Tank Junction",
+    "lat": 12.9349,
+    "lng": 77.6248,
+    "signals": [
+      { "id": "TL006_N", "direction": "North", "lat": 12.9352, "lng": 77.6245 },
+      { "id": "TL006_S", "direction": "South", "lat": 12.9346, "lng": 77.6247 },
+      { "id": "TL006_E", "direction": "East", "lat": 12.9349, "lng": 77.6251 }
+    ]
+  }
+]

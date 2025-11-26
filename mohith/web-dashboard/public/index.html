@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>IoT Ambulance Dashboard</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.css"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-routing-machine@3.2.12/dist/leaflet-routing-machine.js"></script>
+    <script src="/socket.io/socket.io.js"></script>
+  </head>
+  <body>
+    <div id="topbar">
+      <h1>Ambulance Dashboard</h1>
+    </div>
+    <div id="container">
+      <div id="map"></div>
+      <div id="panel">
+        <h2>Traffic Light Status</h2>
+        <ul id="lightsList"></ul>
+        <h2>Ambulances</h2>
+        <ul id="ambulanceList"></ul>
+        <h2>Notifications</h2>
+        <div id="notifications"></div>
+      </div>
+    </div>
+
+    <script src="/map-client.js"></script>
+  </body>
+</html>
